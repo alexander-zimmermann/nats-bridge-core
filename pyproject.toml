@@ -35,7 +35,7 @@ dev = [
     "ruff>=0.17.8",
     "mypy>=2.5.0",
     "pre-commit>=4.7.0",
-    "types-jsonschema>=4.26.0.20261223",
+    "types-jsonschema>=4.26.0.20261224",
     "types-PyYAML>=6.0.12.20261223",
 ]
 
